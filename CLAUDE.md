@@ -80,7 +80,10 @@ See @STATUS.md for detailed progress.
 ## Quick Start for New Session
 
 ```bash
-# Load current context
+# For NEW projects - initialize based on your requirements
+/project:init [brief description of your project]
+
+# For EXISTING projects - load current context
 /project:context
 
 # See what to do next

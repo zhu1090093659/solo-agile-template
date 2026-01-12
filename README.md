@@ -127,6 +127,7 @@ When running in development mode:
 
 | Command | Description |
 |---------|-------------|
+| `/project:init` | Initialize project based on your requirements |
 | `/project:context` | Load current work context |
 | `/project:next` | Recommend next task |
 | `/project:done "msg"` | Mark task complete |
